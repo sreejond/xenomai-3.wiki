@@ -1,4 +1,3 @@
-# Install Xenomai-3 in Debian 9 (Stretch)
 These documentation demonstrates how to build and install a Cobalt Core for Xenomai 3.0.5 in Debian 9. Although, up to this day Xenomai 3.0.6 is the latest version, but I found this version failed to build Linux kernel. So far best of my knowledge I know that a patch is available to fix that issue, but I choose to go with Xenomai 3.0.5 which is pretty straight forward.
 
 Before going into the details prepare your machine by installing the following packages. Use `apt-get` or any package manager. But, you may not be able to find some of them using `apt-get`, try to download those packages from Debian package download section and install using `dpkg`.
