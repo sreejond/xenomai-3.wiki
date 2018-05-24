@@ -178,3 +178,11 @@ RTD|     -0.243|      0.178|     10.513|       0|     0|     -0.300|     19.118
 RTD|     -0.187|      0.180|      4.929|       0|     0|     -0.300|     19.118
 
 ```
+That's all. Your machine is ready for real time.
+
+Here are the list of documents that helped me to build my system.
+* [Installing Xenomai 3.x](https://xenomai.org//installing-xenomai-3-x/)
+* [Real-Time Programming with Xenomai 3 - Part 1: Installation and Basic Setup](https://www.ashwinnarayan.com/post/xenomai-realtime-programming/)
+* [(Beta) Xenomai 3.0.5 on Ubuntu 14.04/16.04](http://rtt-lwr.readthedocs.io/en/latest/rtpc/xenomai3.html#get-the-linux-kernel)
+* [Configuring for x86-based dual kernels](https://xenomai.org//2014/06/configuring-for-x86-based-dual-kernels/)
+* [Troubleshooting a dual kernel configuration](http://www.xenomai.org/documentation/xenomai-3/html/TROUBLESHOOTING.COBALT/)
