@@ -40,7 +40,7 @@ To apply Xenomai patch you need to know your machine architecture. `uname -m` co
 ```
 make menuconfig
 ```
-Following are the recommended configurations I have used to build the linux kernel.
+Following are the recommended configurations I used to build the linux kernel.
 ```
 # General setup
   --> Local version - append to kernel release: -xenomai-3.0.5
